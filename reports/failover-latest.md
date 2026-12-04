@@ -1,9 +1,9 @@
-# Failover test report -- 20261203-023451
+# Failover test report -- 20261204-043109
 
 | Engine | Write downtime | Acknowledged writes | Persisted | Lost | Node rejoined as replica |
 |---|---|---|---|---|---|
-| PostgreSQL (Patroni, synchronous) | 30.68s | 17 | 17 | 0 | yes |
-| MySQL (async + promotion script) | 8.2s | 15 | 15 | 0 | yes |
+| PostgreSQL (Patroni, synchronous) | 31.49s | 17 | 17 | 0 | yes |
+| MySQL (async + promotion script) | 10.75s | 16 | 16 | 0 | yes |
 
 PostgreSQL uses `synchronous_mode` in Patroni: an acknowledged write is durable on
 the sync standby before the client sees success, so lost=0 is the expected and
