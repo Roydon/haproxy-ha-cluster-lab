@@ -17,12 +17,12 @@ back automatically.
 ## Latest failover results (auto-updated nightly by `full-stack.yml`)
 
 <!-- FAILOVER_RESULTS_START -->
-# Failover test report -- 20261228-114805
+# Failover test report -- 20261229-111645
 
 | Engine | Write downtime | Acknowledged writes | Persisted | Lost | Node rejoined as replica |
 |---|---|---|---|---|---|
-| PostgreSQL (Patroni, synchronous) | 34.91s | 17 | 17 | 0 | yes |
-| MySQL (async + promotion script) | 11.37s | 16 | 16 | 0 | yes |
+| PostgreSQL (Patroni, synchronous) | 29.58s | 17 | 17 | 0 | yes |
+| MySQL (async + promotion script) | 8.29s | 15 | 15 | 0 | yes |
 
 PostgreSQL uses `synchronous_mode` in Patroni: an acknowledged write is durable on
 the sync standby before the client sees success, so lost=0 is the expected and
